@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>屠胡令 - 主题主页</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "SimHei", "Microsoft YaHei", sans-serif;
+            color: #fff;
+            overflow-x: hidden;
+            background-color: #000;
+            /* 替换为新背景图片链接，保留完整展示属性 */
+            background: url('https://q6.itc.cn/images01/20250105/43f88d37bd1a44678c012bbf4b3bd9c0.jpeg') no-repeat center center fixed;
+            background-size: contain; /* 完整展示图片，不拉伸/裁剪 */
+            background-color: #000; /* 补充底色，避免图片外空白 */
+        }
+
+        /* 主页头部 */
+        .header {
+            padding: 2rem 5%;
+            text-align: center;
+            background: linear-gradient(to bottom, rgba(0,0,0,0.7), transparent);
+            position: relative;
+            z-index: 1;
+        }
+
+        .header h1 {
+            font-size: 3.5rem;
+            text-shadow: 0 0 10px #ff0000, 0 0 20px #ff0000;
+            letter-spacing: 0.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .header p {
+            font-size: 1.2rem;
+            text-shadow: 0 0 5px #000;
+            opacity: 0.9;
+        }
+
+        /* 主体内容 */
+        .main-content {
+            max-width: 1200px;
+            margin: 3rem auto;
+            padding: 0 5%;
+            position: relative;
+            z-index: 1;
+        }
+
+        .content-card {
+            background: rgba(0,0,0,0.6);
+            border: 1px solid #ff4400;
+            border-radius: 8px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .content-card h2 {
+            color: #ff4400;
+            margin-bottom: 1rem;
+            border-bottom: 1px solid #ff4400;
+            padding-bottom: 0.5rem;
+        }
+
+        .content-card p {
+            line-height: 1.8;
+            margin-bottom: 1rem;
+            text-indent: 2em;
+        }
+
+        /* 响应式适配 */
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 2.5rem;
+            }
+            .content-card {
+                padding: 1.5rem;
+            }
+            /* 移动端优先覆盖，保证视觉效果 */
+            body {
+                background-size: cover;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- 页面头部 -->
+    <header class="header">
+        <h1>屠胡令</h1>
+        <p>历史背景 · 核心内涵 · 后世影响</p>
+    </header>
+
+    <!-- 主体内容 -->
+    <main class="main-content">
+        <div class="content-card">
+            <h2>历史背景</h2>
+            <p>五胡乱华时期，北方游牧民族南下，中原大地陷入长期战乱，百姓流离失所，汉民族面临空前的生存危机。在此背景下，冉闵颁布“屠胡令”，旨在反抗胡人统治，捍卫汉民族的生存空间。</p>
+            <p>彼时，胡人政权对中原百姓的压迫日益加剧，苛政、屠杀屡见不鲜，冉闵的“屠胡令”成为当时底层民众反抗压迫的重要旗帜，也深刻影响了当时的民族格局。</p>
+        </div>
+
+        <div class="content-card">
+            <h2>核心内涵</h2>
+            <p>“屠胡令”核心是号召中原汉人起来反抗胡人，驱逐或诛杀欺压汉人的胡人势力，其本质是民族矛盾激化下的反抗举措。这一政令在短期内凝聚了汉人的反抗力量，一定程度上遏制了胡人对中原的进一步侵掠。</p>
+            <p>需要客观认识的是，“屠胡令”虽带有强烈的时代反抗色彩，但也反映了当时民族矛盾的尖锐性，其历史影响兼具正反两面，需放在具体的历史语境中辩证看待。</p>
+        </div>
+
+        <div class="content-card">
+            <h2>后世评价</h2>
+            <p>对于“屠胡令”的历史评价历来存在争议，部分观点认为其在汉民族危亡之际起到了保全族群的作用；另一部分观点则指出，其极端的民族对立导向也造成了大量无辜伤亡，加剧了民族冲突。</p>
+            <p>从历史研究角度，“屠胡令”是五胡乱华时期民族矛盾的集中体现，为后世认识魏晋南北朝的民族关系提供了重要的历史样本。</p>
+        </div>
+    </main>
+</body>
+</html>
